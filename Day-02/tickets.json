@@ -1,0 +1,7 @@
+[
+  {"id": 1, "text": "I was double charged for my monthly subscription.", "category": "Billing"},
+  {"id": 2, "text": "The application crashes every time I open the dashboard.", "category": "Technical"},
+  {"id": 3, "text": "I forgot my password and cannot log in.", "category": "Account"},
+  {"id": 4, "text": "Need a tax invoice for last month's payment.", "category": "Billing"},
+  {"id": 5, "text": "Feature request: Add dark mode to the mobile app.", "category": "Technical"}
+]
