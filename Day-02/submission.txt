@@ -1,5 +1,15 @@
-Day-02 Assignment Summary:
-1. Zero-shot Accuracy: 5/5
-2. Few-shot Accuracy: 5/5
-3. Valid JSON Format Score: 5/5
-4. Limitation: Open-ended tickets with mixed categories require strict schema rules to avoid ambiguous classification.
+Day-02 Assignment Summary
+
+1. Zero-Shot Prompt:
+Classify ticket into: Billing, Technical, Account.
+
+2. Few-Shot Prompt:
+Classify tickets. Example: 'Refund needed' -> Billing. 'App broken' -> Technical.
+
+3. Routing & JSON Scores:
+- Zero-shot Routing Score: 5/5
+- Few-shot Routing Score: 5/5
+- Valid JSON Format Score: 5/5
+
+4. Limitation:
+Open-ended tickets with mixed categories require strict schema rules to avoid ambiguous classification.
