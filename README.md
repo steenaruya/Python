@@ -22,3 +22,9 @@ This project demonstrates integrating Large Language Models (LLMs) using Python,
 - `python 2_groq_message_response.py`
 - `python 3_groq_chat.py`
 - `python request_api.py`
+## Day-02: Support-Ticket Classifier
+
+- `tickets.json`: Sample support tickets dataset across categories.
+- `compare.py` & `compare_output.txt`: Zero-shot vs. few-shot classification comparison and output log.
+- `json_test.py` & `jsonTest_output.txt`: Strict JSON response validation test and output log.
+- `submission.txt`: Final evaluation summary and notes.
